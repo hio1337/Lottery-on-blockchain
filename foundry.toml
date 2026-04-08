@@ -15,3 +15,8 @@ fs_permissions = [
 
 [fuzz]
 runs = 256
+
+[fmt]
+line_length = 140
+tab_width = 4
+bracket_style = "next_line"
